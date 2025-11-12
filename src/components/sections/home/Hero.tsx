@@ -8,7 +8,7 @@ import { useSmartNavigation } from '@/hooks/useSmartNavigation';
 
 const DEFAULT_HERO = {
   badge: 'New: Advanced Testing Platform',
-  title: 'Build and deploy tests faster with',
+  title: 'test and deploy tests faster with',
   titleHighlight: 'intelligent automation',
   description:
     'Streamline your testing workflow with our comprehensive platform. Perfect for development teams, QA professionals, and continuous integration pipelines.',
